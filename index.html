@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Patel Krincy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">PK<span class="dot">.</span></div>
+            <ul class="nav-links">
+                <li><a href="#hero" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight">Krincy</span></h1>
+            <p class="subtitle">Computer Science Engineering Student & Full-Stack Developer</p>
+            <a href="#projects" class="btn-glow">View My Work</a>
+        </div>
+        
+        <div class="corner-github">
+            <a href="https://github.com" target="_blank" aria-label="GitHub Profile">
+                <i class="fab fa-github"></i>
+            </a>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="underline"></div>
+            <p>I am pursuing my B.Tech in Computer Science Engineering. I love building clean, functional web applications and solving complex algorithmic problems.</p>
+        </div>
+    </section>
+
+    <section id="skills" class="section dark-bg">
+        <div class="container">
+            <h2>Technical Skills</h2>
+            <div class="underline"></div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fas fa-code icon-blue"></i>
+                    <h3>Languages</h3>
+                    <p>C, C++, Python, Java, JavaScript</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-laptop-code icon-purple"></i>
+                    <h3>Web Dev</h3>
+                    <p>HTML, CSS, React, Node.js</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-database icon-cyan"></i>
+                    <h3>Databases</h3>
+                    <p>MySQL, MongoDB</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <h2>Featured Projects</h2>
+            <div class="underline"></div>
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <i class="fas fa-folder project-icon"></i>
+                        <a href="#" target="_blank"><i class="fab fa-github external-icon"></i></a>
+                    </div>
+                    <h3>College Admission System</h3>
+                    <p>A web application built using HTML, CSS, and JavaScript to manage student data and streamline admission processes.</p>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <i class="fas fa-folder project-icon"></i>
+                        <a href="#" target="_blank"><i class="fab fa-github external-icon"></i></a>
+                    </div>
+                    <h3>Todo App</h3>
+                    <p>A clean, efficient task manager built with native JavaScript to track daily tasks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section dark-bg">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="underline"></div>
+            <p class="contact-text">Feel free to reach out for collaborations or just a tech chat!</p>
+            <form id="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn-glow">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

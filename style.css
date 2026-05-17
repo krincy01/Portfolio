@@ -1,0 +1,323 @@
+/* Base Resets & Typography */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --bg-dark: #070b19;
+    --bg-card: rgba(15, 23, 42, 0.4);
+    --accent-blue: #38bdf8;
+    --accent-purple: #a855f7;
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+    --border-color: rgba(255, 255, 255, 0.08);
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Container limits width beautifully */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+/* Modern Glowing Navbar */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(7, 11, 25, 0.8);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    z-index: 1000;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1.2rem 2rem;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--text-main);
+    text-shadow: 0 0 10px rgba(56, 189, 248, 0.3);
+}
+
+.logo .dot {
+    color: var(--accent-blue);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li a {
+    color: var(--text-muted);
+    text-decoration: none;
+    margin-left: 2.2rem;
+    font-weight: 400;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+.nav-links li a:hover, .nav-links li a.active {
+    color: var(--accent-blue);
+}
+
+/* Underlining effect for active nav item */
+.nav-links li a.active::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: var(--accent-blue);
+    box-shadow: 0 0 8px var(--accent-blue);
+}
+
+/* Section Common Titles */
+.section {
+    padding: 8rem 0;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+.underline {
+    width: 50px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--accent-blue), var(--accent-purple));
+    margin: 0.8rem auto 2.5rem;
+    border-radius: 2px;
+}
+
+.dark-bg {
+    background-color: rgba(15, 23, 42, 0.25);
+}
+
+/* Tech-Mesh Hero Section */
+.hero-section {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 1.5rem;
+    background-color: var(--bg-dark);
+    background-image: radial-gradient(circle at center, rgba(7, 11, 25, 0.2) 0%, #070b19 80%),
+                      url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1920');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin-bottom: 0.5rem;
+}
+
+.highlight {
+    background: linear-gradient(120deg, #38bdf8, #818cf8);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: var(--accent-blue); /* Fallback */
+}
+
+.subtitle {
+    color: var(--text-muted);
+    font-size: 1.15rem;
+    font-weight: 300;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Neon Glow Button */
+.btn-glow {
+    display: inline-block;
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.2), rgba(168, 85, 247, 0.2));
+    color: var(--text-main);
+    padding: 0.85rem 2.2rem;
+    margin-top: 2.5rem;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border: 1px solid rgba(56, 189, 248, 0.5);
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.15);
+    transition: all 0.3s ease;
+}
+
+.btn-glow:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.4), rgba(168, 85, 247, 0.4));
+    box-shadow: 0 0 30px rgba(56, 189, 248, 0.4);
+    border-color: rgba(56, 189, 248, 0.8);
+}
+
+/* Floating Corner GitHub Element */
+.corner-github {
+    position: absolute;
+    bottom: 40px;
+    right: 40px;
+}
+
+.corner-github a {
+    color: var(--text-muted);
+    font-size: 2.2rem;
+    transition: color 0.3s, transform 0.3s;
+    display: inline-block;
+}
+
+.corner-github a:hover {
+    color: var(--text-main);
+    transform: scale(1.1);
+}
+
+/* Glassmorphism Grids & Cards */
+.skills-grid, .project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.skill-card, .project-card {
+    background: var(--bg-card);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    padding: 2.5rem 2rem;
+    border-radius: 16px;
+    border: 1px solid var(--border-color);
+    text-align: left;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), border-color 0.3s;
+}
+
+.skill-card:hover, .project-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(56, 189, 248, 0.3);
+    background: rgba(15, 23, 42, 0.6);
+}
+
+/* Card Elements Customizing */
+.skill-card i {
+    font-size: 2.2rem;
+    margin-bottom: 1.2rem;
+}
+
+.icon-blue { color: #38bdf8; }
+.icon-purple { color: #a855f7; }
+.icon-cyan { color: #06b6d4; }
+
+.skill-card h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.25rem;
+}
+
+.skill-card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* Project Cards Specifics */
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.project-icon {
+    font-size: 2rem;
+    color: var(--accent-blue);
+}
+
+.external-icon {
+    font-size: 1.3rem;
+    color: var(--text-muted);
+    transition: color 0.3s;
+}
+
+.external-icon:hover {
+    color: var(--text-main);
+}
+
+.project-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.8rem;
+}
+
+.project-card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* Modern Contact Form */
+.contact-text {
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+}
+
+#contact-form {
+    max-width: 550px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+#contact-form input, #contact-form textarea {
+    width: 100%;
+    padding: 1rem 1.2rem;
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid var(--border-color);
+    color: var(--text-main);
+    border-radius: 10px;
+    font-size: 0.95rem;
+    transition: border-color 0.3s, background 0.3s;
+}
+
+#contact-form input:focus, #contact-form textarea:focus {
+    outline: none;
+    border-color: var(--accent-blue);
+    background: rgba(15, 23, 42, 0.9);
+}
+
+#contact-form .btn-glow {
+    align-self: center;
+    margin-top: 0.5rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero-content h1 { font-size: 2.5rem; }
+    .nav-links { display: none; } 
+    .corner-github { bottom: 20px; right: 20px; }
+}
